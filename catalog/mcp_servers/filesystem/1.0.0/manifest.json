@@ -1,0 +1,10 @@
+{
+  "id": "filesystem",
+  "version": "1.0.0",
+  "name": "Filesystem MCP",
+  "description": "Example filesystem MCP server scoped to the session workspace.",
+  "transport": "stdio",
+  "command": ["mcp-filesystem", "--root", "/workspace"],
+  "permissions": ["workspace:read", "workspace:write"]
+}
+

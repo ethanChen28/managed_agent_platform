@@ -1,0 +1,62 @@
+{
+  "session_id": "demo-platform-design",
+  "base_image": "claude-agent-sdk:thin-2026-06",
+  "primary_agent": {
+    "id": "platform-architect",
+    "version": "1.0.0"
+  },
+  "skills": [
+    {
+      "id": "spec-writer",
+      "version": "1.0.0"
+    },
+    {
+      "id": "kb-grounding",
+      "version": "1.0.0"
+    },
+    {
+      "id": "test-case-generator",
+      "version": "1.0.0"
+    }
+  ],
+  "subagents": [
+    {
+      "id": "code-reviewer",
+      "version": "1.0.0"
+    },
+    {
+      "id": "qa-engineer",
+      "version": "1.0.0"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "id": "platform-docs",
+      "version": "1.0.0"
+    },
+    {
+      "id": "security-policies",
+      "version": "1.0.0"
+    }
+  ],
+  "mcp_servers": [
+    {
+      "id": "filesystem",
+      "version": "1.0.0"
+    },
+    {
+      "id": "git",
+      "version": "1.0.0"
+    }
+  ],
+  "workspace": {
+    "persistence": "ephemeral"
+  },
+  "policy": {
+    "network": "restricted",
+    "filesystem": "workspace-write",
+    "secrets": "brokered",
+    "audit": true
+  }
+}
+

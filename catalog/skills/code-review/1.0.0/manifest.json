@@ -1,0 +1,9 @@
+{
+  "id": "code-review",
+  "version": "1.0.0",
+  "name": "Code Review",
+  "description": "Reviews code changes for correctness, maintainability, regressions, and missing tests.",
+  "entrypoint": "SKILL.md",
+  "tags": ["engineering", "review", "quality"]
+}
+

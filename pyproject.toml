@@ -1,0 +1,9 @@
+[project]
+name = "managed-agent-prototype"
+version = "0.1.0"
+description = "Minimal managed agent runtime prototype with built-in skills and agents."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["managed_agent", "mock_agent_runtime"]
+

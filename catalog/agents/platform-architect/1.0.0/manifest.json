@@ -1,0 +1,10 @@
+{
+  "id": "platform-architect",
+  "version": "1.0.0",
+  "name": "Platform Architect",
+  "description": "Designs managed agent platform architecture, runtime boundaries, and capability injection flows.",
+  "prompt": "AGENT.md",
+  "default_model": "claude-sonnet",
+  "allowed_tools": ["read_files", "write_specs", "search_catalog"]
+}
+

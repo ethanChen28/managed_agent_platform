@@ -1,0 +1,46 @@
+{
+  "session_id": "mock-runtime-smoke",
+  "base_image": "managed-agent/mock-claude-sdk:local",
+  "primary_agent": {
+    "id": "platform-architect",
+    "version": "1.0.0"
+  },
+  "skills": [
+    {
+      "id": "spec-writer",
+      "version": "1.0.0"
+    },
+    {
+      "id": "kb-grounding",
+      "version": "1.0.0"
+    }
+  ],
+  "subagents": [
+    {
+      "id": "qa-engineer",
+      "version": "1.0.0"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "id": "platform-docs",
+      "version": "1.0.0"
+    }
+  ],
+  "mcp_servers": [
+    {
+      "id": "filesystem",
+      "version": "1.0.0"
+    }
+  ],
+  "workspace": {
+    "persistence": "ephemeral"
+  },
+  "policy": {
+    "network": "none",
+    "filesystem": "workspace-write",
+    "secrets": "brokered",
+    "audit": true
+  }
+}
+

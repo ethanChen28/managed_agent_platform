@@ -1,0 +1,10 @@
+{
+  "id": "qa-engineer",
+  "version": "1.0.0",
+  "name": "QA Engineer",
+  "description": "Turns requirements and implementation notes into practical verification scenarios.",
+  "prompt": "AGENT.md",
+  "default_model": "claude-sonnet",
+  "allowed_tools": ["read_specs", "write_tests", "run_tests"]
+}
+

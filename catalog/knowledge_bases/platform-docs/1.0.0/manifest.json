@@ -1,0 +1,9 @@
+{
+  "id": "platform-docs",
+  "version": "1.0.0",
+  "name": "Platform Docs",
+  "description": "Example managed-agent platform architecture and operating notes.",
+  "retriever_url": "mock://retrievers/platform-docs",
+  "scope": "project"
+}
+

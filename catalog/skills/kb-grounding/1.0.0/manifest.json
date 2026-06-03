@@ -1,0 +1,9 @@
+{
+  "id": "kb-grounding",
+  "version": "1.0.0",
+  "name": "Knowledge Base Grounding",
+  "description": "Forces answers to cite retrieved knowledge snippets and call out uncertain claims.",
+  "entrypoint": "SKILL.md",
+  "tags": ["retrieval", "knowledge-base", "accuracy"]
+}
+

@@ -1,0 +1,9 @@
+{
+  "id": "spec-writer",
+  "version": "1.0.0",
+  "name": "Spec Writer",
+  "description": "Turns rough product or platform ideas into clear specs with goals, constraints, and acceptance criteria.",
+  "entrypoint": "SKILL.md",
+  "tags": ["planning", "requirements", "spec"]
+}
+

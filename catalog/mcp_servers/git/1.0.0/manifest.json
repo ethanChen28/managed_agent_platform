@@ -1,0 +1,10 @@
+{
+  "id": "git",
+  "version": "1.0.0",
+  "name": "Git MCP",
+  "description": "Example Git MCP server with read-only repository access.",
+  "transport": "stdio",
+  "command": ["mcp-git", "--mode", "read-only"],
+  "permissions": ["repo:read"]
+}
+

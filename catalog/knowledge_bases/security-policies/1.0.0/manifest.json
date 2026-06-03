@@ -1,0 +1,9 @@
+{
+  "id": "security-policies",
+  "version": "1.0.0",
+  "name": "Security Policies",
+  "description": "Example policy knowledge base for sandbox, network, and secret handling rules.",
+  "retriever_url": "mock://retrievers/security-policies",
+  "scope": "organization"
+}
+

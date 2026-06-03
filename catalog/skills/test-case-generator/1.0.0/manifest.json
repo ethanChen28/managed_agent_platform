@@ -1,0 +1,9 @@
+{
+  "id": "test-case-generator",
+  "version": "1.0.0",
+  "name": "Test Case Generator",
+  "description": "Creates focused test cases from specs, user flows, and known risks.",
+  "entrypoint": "SKILL.md",
+  "tags": ["qa", "testing", "requirements"]
+}
+
